@@ -11,6 +11,7 @@ I have learned Python through NPTEL and Coursera. Now I am learning Git, GitHub 
 
 ### Interested in
 - Open source
+- GenAI
 - AI software development
 - Backend development with Python
 
@@ -18,6 +19,6 @@ I'm still learning, but I'm trying to stay consistent and build in public.
 
 ### Certifications and hackathon
 - The Joy of Computing using Python — NPTEL, IIT Madras, Elite certificate, 75%, Jul-Oct 2026
-- Programming for Everybody (Getting Started with Python) — University of Michigan, Coursera, July 2026
-- AI Foundations: How Artificial Intelligence Works — IBM, Coursera, July 2026
+- Programming for Everybody (Getting Started with Python) — University of Michigan, Coursera, July 2026 — https://coursera.org/share/ccdace2215eeeaa49f5e9ddaba2f669f
+- AI Foundations: How Artificial Intelligence Works — IBM, Coursera, July 2026 — https://coursera.org/share/5a0c9175409cdf1b69a156568706d6fa
 - Participated in Hackathon on Mobile App Development — CMR University, Bengaluru, 31 October 2026
